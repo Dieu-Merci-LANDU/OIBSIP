@@ -1,8 +1,8 @@
-# EDA sur les ventes au détail — Oasis Infobyte (OIBSIP)
+# EDA sur les ventes au détail 
 
 **Rédigé par :** Dieu merci LANDU MANDIANGU  
 **Filière :** Data Analytics  
-**Tâche :** Task 1 — Exploratory Data Analysis (Retail Sales)
+**Tâche :** Task 1  Exploratory Data Analysis (Retail Sales)
 
 ## Aperçu du projet
 Analyse exploratoire du jeu de données `retail_sales_dataset.csv` (1 000 transactions, 0 valeur manquante, 0 doublon) afin d'identifier les moteurs du chiffre d'affaires, la dynamique temporelle, les profils clients et la performance par catégorie.
