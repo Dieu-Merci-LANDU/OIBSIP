@@ -1,4 +1,4 @@
-# Oasis Infobyte — Summer Internship Program (OIBSIP) | Data Analytics
+# Oasis Infobyte Summer Internship Program (OIBSIP) | Data Analytics
 
 **Rédigé par :** Dieu merci LANDU MANDIANGU  
 **Filière :** Data Analytics  
