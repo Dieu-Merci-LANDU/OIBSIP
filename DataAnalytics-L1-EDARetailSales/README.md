@@ -17,7 +17,27 @@ Analyse exploratoire du jeu de données `retail_sales_dataset.csv` (1 000 transa
 1. **Valoriser le panier par le mix prix/offre** : privilégier bundles, options et gammes premium (Electronics, Beauty) plutôt que des remises massives sur le volume.
 2. **Caler les campagnes sur la saisonnalité et les rayons** : anticiper **2023-05** et la fin d'année, activer des coffrets/relances sur Beauty et des lots sur Clothing, tout en sécurisant la collecte en début d'année.
 3. **Marketing unisexe, ciblage d'âge fin** : garder une approche neutre sur le genre et adapter l'angle selon l'âge en contrôlant l'effectif.
+## Arborescence
+```text
+OIBSIP/DataAnalytics-L1-EDARetailSales/
+├── README.md
+├── Tache1_EDA_Ventes_Detail.ipynb
+├── retail_sales_dataset.csv
+└── assets/
+    ├── audit_donnees.png
+    ├── ventes_mensuelles.png
+    ├── top_categories.png
+    └── profil_clients.png
+```
+## Visuels clés
 
+![Audit et inspection des données](assets/audit_donnees.png)
+
+![Évolution mensuelle et trimestrielle des ventes](assets/ventes_mensuelles.png)
+
+![Analyse par catégorie de produits](assets/top_categories.png)
+
+![Profil démographique des clients](assets/profil_clients.png)
 ## Contenu du dossier
 - `Tache1_EDA_Ventes_Detail.ipynb` : notebook complet (nettoyage, stats, séries temporelles, corrélations, croisement catégorie × âge, synthèse produits, conclusion).
 - `retail_sales_dataset.csv` : jeu de données source.
