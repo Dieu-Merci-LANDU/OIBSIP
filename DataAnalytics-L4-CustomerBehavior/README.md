@@ -1,6 +1,3 @@
-### 2. `DataAnalytics-L4-CustomerBehavior/README.md`
-
-```markdown
 # Comportement client et modélisation (L4)
 
 **Rédigé par :** Dieu merci LANDU MANDIANGU  
